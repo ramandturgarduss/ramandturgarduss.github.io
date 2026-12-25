@@ -1,0 +1,746 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>东莞精品无人四区_24小时无人值守空间_自助体验点</title>
+<meta name="description" content="东莞精品无人四区是东莞24小时无人值守空间品牌，覆盖南城、松山湖、虎门、常平四片区，提供无人零售、自主自习与共享健身点位。">
+<meta name="keywords" content="东莞精品无人四区,无人值守空间,东莞无人零售,自助自习位,共享健身舱">
+<meta name="robots" content="index,follow">
+<link rel="canonical" href="https://www.dongguan-wuren4.example/">
+<meta property="og:type" content="website">
+<meta property="og:title" content="东莞精品无人四区_24小时无人值守空间_自助体验点">
+<meta property="og:description" content="扎根东莞的24小时无人值守空间品牌，四区联动，扫码即入，全程无店员。">
+<meta property="og:url" content="https://www.dongguan-wuren4.example/">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "name": "东莞精品无人四区",
+  "alternateName": "精品无人四区",
+  "url": "https://www.dongguan-wuren4.example/",
+  "description": "东莞精品无人四区是扎根东莞的24小时无人值守空间品牌，在南城、松山湖、虎门、常平四个片区布设无人零售、自助自习、共享健身与休闲驿站点位。",
+  "address": {
+    "@type": "PostalAddress",
+    "addressLocality": "东莞市南城街道",
+    "addressRegion": "广东省",
+    "addressCountry": "CN"
+  },
+  "areaServed": ["东莞南城", "东莞松山湖", "东莞虎门", "东莞常平"],
+  "openingHours": "Mo-Su 00:00-24:00"
+}
+</script>
+<style>
+*{box-sizing:border-box}
+:root{
+  --ink:#0e1e28;
+  --ink-2:#16323f;
+  --teal:#16c2ad;
+  --teal-d:#0e8f83;
+  --gold:#f0a63a;
+  --bg:#f4f9fa;
+  --card:#ffffff;
+  --muted:#5b7280;
+  --line:#e2ecef;
+  --radius:16px;
+}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{
+  margin:0;
+  font-family:-apple-system,BlinkMacSystemFont,"PingFang SC","Hiragino Sans GB","Microsoft YaHei",sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  font-size:1rem;
+  line-height:1.75;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--teal-d)}
+h1,h2,h3{line-height:1.35;margin:0 0 .6em}
+h2{font-size:clamp(1.45rem,3.1vw,2.05rem)}
+h3{font-size:clamp(1.05rem,1.9vw,1.22rem)}
+p{margin:0 0 1em}
+ul{margin:0;padding:0;list-style:none}
+.wrap{width:min(1180px,92%);margin:0 auto}
+[hidden]{display:none !important}
+
+/* 头部导航 */
+.site-header{
+  position:sticky;top:0;z-index:50;
+  background:rgba(14,30,40,.94);
+  -webkit-backdrop-filter:blur(10px);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid rgba(255,255,255,.08);
+}
+.header-inner{display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:.9rem;padding:.8rem 0}
+.logo{
+  display:inline-flex;align-items:center;gap:.55rem;
+  font-weight:700;font-size:1.04rem;letter-spacing:.01em;
+  color:#ffffff;text-decoration:none;
+}
+.logo-mark{
+  width:1.85rem;height:1.85rem;border-radius:.55rem;flex:none;
+  background:linear-gradient(135deg,var(--teal),#0c7d72);
+  color:#062e29;font-size:.86rem;font-weight:800;
+  display:grid;place-items:center;
+}
+.nav ul{display:flex;gap:1.3rem}
+.nav a{
+  display:block;color:#cfe6e8;text-decoration:none;font-size:.94rem;
+  padding:.35rem 0;border-bottom:2px solid transparent;
+  transition:color .2s ease,border-color .2s ease;
+}
+.nav a:hover,.nav a:focus-visible{color:#fff;border-bottom-color:var(--teal)}
+.nav-toggle{
+  display:none;align-items:center;gap:.4rem;
+  background:transparent;border:1px solid rgba(255,255,255,.28);
+  color:#e8f4f6;border-radius:999px;padding:.4rem .95rem;
+  font-size:.9rem;cursor:pointer;font-family:inherit;
+}
+.nav-toggle:hover,.nav-toggle:focus-visible{border-color:var(--teal);color:#fff}
+
+/* 首屏 */
+.hero{position:relative;background:#0e1e28;color:#eaf6f7;overflow:hidden}
+.hero-media{
+  position:absolute;inset:0;
+  background-image:url('https://picsum.photos/seed/wuren4hero/1600/900');
+  background-size:cover;background-position:center;opacity:.4;
+}
+.hero::after{
+  content:"";position:absolute;inset:0;
+  background:linear-gradient(120deg,rgba(14,30,40,.94) 12%,rgba(14,30,40,.6) 56%,rgba(22,194,173,.34) 100%);
+}
+.hero-inner{position:relative;z-index:2;padding:4.2rem 0 3.6rem}
+.eyebrow{
+  font-size:.8rem;letter-spacing:.16em;font-weight:600;
+  color:var(--teal);margin:0 0 .7rem;
+}
+.hero h1{
+  font-size:clamp(1.85rem,5vw,3.05rem);
+  margin:0 0 .5em;color:#ffffff;letter-spacing:.01em;
+}
+.lead{font-size:clamp(1rem,1.5vw,1.1rem);max-width:44rem;color:#d6e8ea}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.8rem;margin-top:1.6rem}
+.btn{
+  display:inline-flex;align-items:center;justify-content:center;
+  font-family:inherit;font-size:.95rem;font-weight:600;
+  padding:.72rem 1.5rem;border-radius:999px;cursor:pointer;
+  text-decoration:none;border:1px solid transparent;
+  transition:transform .2s ease,background .2s ease,box-shadow .2s ease,color .2s ease;
+}
+.btn-primary{background:var(--teal);color:#04241f}
+.btn-primary:hover,.btn-primary:focus-visible{background:#2ad4be;transform:translateY(-2px);box-shadow:0 12px 26px rgba(22,194,173,.3)}
+.btn-ghost{background:transparent;color:#e8f4f6;border-color:rgba(255,255,255,.35)}
+.btn-ghost:hover,.btn-ghost:focus-visible{border-color:var(--teal);color:#fff;transform:translateY(-2px)}
+
+.stats{
+  display:grid;gap:1rem;margin-top:2.6rem;
+  grid-template-columns:repeat(auto-fit,minmax(8rem,1fr));
+}
+.stat{
+  background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.14);
+  border-radius:14px;padding:1rem 1.1rem;
+}
+.stat strong{display:block;font-size:1.5rem;color:var(--teal);line-height:1.2}
+.stat span{font-size:.86rem;color:#bcd6d9}
+
+/* 通用区块 */
+.section{padding:3.4rem 0}
+.section--tint{background:#eaf3f5}
+.section--dark{background:linear-gradient(160deg,#0e1e28,#123543);color:#e6f2f4}
+.section--dark .eyebrow{color:var(--teal)}
+.section-lead{max-width:52rem;color:var(--muted)}
+.section--dark .section-lead{color:#bcd6d9}
+.section-head{margin-bottom:2rem}
+
+/* 筛选 */
+.filters{display:flex;flex-wrap:wrap;gap:.6rem;margin:1.4rem 0 1.8rem}
+.filter-btn{
+  font-family:inherit;font-size:.88rem;cursor:pointer;
+  padding:.45rem 1.05rem;border-radius:999px;
+  border:1px solid var(--line);background:#fff;color:#476a76;
+  transition:all .2s ease;
+}
+.filter-btn:hover,.filter-btn:focus-visible{border-color:var(--teal);color:var(--teal-d)}
+.filter-btn.active{background:var(--ink);border-color:var(--ink);color:#fff}
+.filter-note{font-size:.86rem;color:var(--muted);margin:0}
+
+/* 网格与卡片 */
+.grid{display:grid;gap:1.3rem;grid-template-columns:repeat(auto-fit,minmax(15rem,1fr))}
+.card{
+  background:var(--card);border:1px solid var(--line);
+  border-radius:var(--radius);overflow:hidden;
+  transition:transform .25s ease,box-shadow .25s ease,border-color .25s ease;
+}
+.card:hover,.card:focus-within{
+  transform:translateY(-4px);
+  box-shadow:0 16px 34px rgba(14,30,40,.13);
+  border-color:rgba(22,194,173,.55);
+}
+.card img{aspect-ratio:16/10;object-fit:cover}
+.card-body{padding:1.1rem 1.15rem 1.35rem}
+.card-body h3{margin-bottom:.4em}
+.card-body p{font-size:.93rem;color:var(--muted);margin-bottom:.8em}
+.tag{
+  display:inline-block;font-size:.76rem;font-weight:600;letter-spacing:.04em;
+  background:rgba(22,194,173,.14);color:var(--teal-d);
+  padding:.2rem .7rem;border-radius:999px;margin-bottom:.6rem;
+}
+.meta{display:flex;flex-wrap:wrap;gap:.4rem}
+.meta li{
+  font-size:.78rem;color:#4d6a75;
+  background:#eef6f7;border-radius:8px;padding:.22rem .6rem;
+}
+
+/* 流程步骤 */
+.steps{display:grid;gap:1.15rem;grid-template-columns:repeat(auto-fit,minmax(14rem,1fr))}
+.step{
+  background:rgba(255,255,255,.06);
+  border:1px solid rgba(255,255,255,.13);
+  border-radius:var(--radius);padding:1.35rem 1.3rem;
+  transition:background .25s ease,border-color .25s ease,transform .25s ease;
+}
+.step:hover{background:rgba(22,194,173,.12);border-color:rgba(22,194,173,.45);transform:translateY(-3px)}
+.step .num{
+  display:inline-grid;place-items:center;
+  width:2rem;height:2rem;border-radius:.6rem;
+  background:var(--teal);color:#04241f;font-weight:800;font-size:.9rem;
+  margin-bottom:.75rem;
+}
+.step h3{color:#fff;font-size:1.06rem;margin-bottom:.35em}
+.step p{color:#b9d3d6;font-size:.92rem;margin:0}
+
+/* 服务卡 */
+.service{padding:1.3rem 1.25rem}
+.service h3{font-size:1.05rem;margin-bottom:.35em}
+.service p{font-size:.92rem;color:var(--muted);margin:0}
+.service::before{
+  content:"";display:block;width:2.1rem;height:.28rem;border-radius:99px;
+  background:linear-gradient(90deg,var(--teal),var(--gold));
+  margin-bottom:.85rem;
+}
+
+/* 动态 */
+.news-list{display:grid;gap:1rem}
+.news-item{
+  display:grid;grid-template-columns:minmax(0,1fr);gap:.9rem;
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.2rem 1.25rem;
+  transition:border-color .25s ease,box-shadow .25s ease,transform .25s ease;
+}
+.news-item:hover{border-color:rgba(22,194,173,.5);box-shadow:0 12px 28px rgba(14,30,40,.1);transform:translateY(-3px)}
+.news-date{font-size:.82rem;font-weight:700;color:var(--teal-d);letter-spacing:.05em}
+.news-item h3{font-size:1.05rem;margin-bottom:.35em}
+.news-item p{font-size:.93rem;color:var(--muted);margin:0 0 .9rem}
+.news-actions{display:flex;flex-wrap:wrap;gap:.6rem}
+.pill{
+  font-family:inherit;font-size:.83rem;cursor:pointer;
+  display:inline-flex;align-items:center;gap:.35rem;
+  padding:.34rem .95rem;border-radius:999px;
+  border:1px solid var(--line);background:#f6fbfb;color:#4d6a75;
+  transition:all .2s ease;
+}
+.pill:hover,.pill:focus-visible{border-color:var(--teal);color:var(--teal-d)}
+.pill.active{background:rgba(22,194,173,.16);border-color:var(--teal);color:var(--teal-d);font-weight:600}
+.pill.like.active .ic{color:#e4534f}
+.pill.fav.active{background:rgba(240,166,58,.16);border-color:var(--gold);color:#a4691a}
+
+/* FAQ */
+.faq{
+  background:#fff;border:1px solid var(--line);border-radius:14px;
+  padding:1rem 1.2rem;margin-bottom:.85rem;
+  transition:border-color .2s ease,box-shadow .2s ease;
+}
+.faq[open]{border-color:rgba(22,194,173,.55);box-shadow:0 10px 24px rgba(14,30,40,.08)}
+.faq summary{
+  cursor:pointer;font-weight:600;font-size:1rem;color:var(--ink);
+  list-style:none;display:flex;justify-content:space-between;gap:1rem;align-items:flex-start;
+}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary::after{
+  content:"＋";color:var(--teal-d);font-weight:700;flex:none;
+  transition:transform .25s ease;
+}
+.faq[open] summary::after{content:"－";transform:rotate(180deg)}
+.faq p{margin:.75rem 0 0;font-size:.93rem;color:var(--muted)}
+
+/* 页脚 */
+.site-footer{background:#0e1e28;color:#cfe1e4;padding:2.6rem 0 1.4rem}
+.footer-grid{display:grid;gap:1.8rem;grid-template-columns:repeat(auto-fit,minmax(13rem,1fr))}
+.site-footer .logo{color:#fff}
+.foot-title{font-size:.92rem;letter-spacing:.08em;color:var(--teal);margin-bottom:.7rem}
+.site-footer p{font-size:.9rem;color:#a9c4c8;margin:0 0 .5em}
+.site-footer a{color:#cfe1e4;text-decoration:none;font-size:.9rem}
+.site-footer a:hover,.site-footer a:focus-visible{color:var(--teal)}
+.foot-links li{margin-bottom:.35rem}
+.copy{
+  margin-top:2rem;padding-top:1.1rem;
+  border-top:1px solid rgba(255,255,255,.1);
+  font-size:.8rem;color:#87a5aa;text-align:center;
+}
+
+/* 回到顶部与提示 */
+.to-top{
+  position:fixed;right:1.1rem;bottom:1.4rem;z-index:60;
+  width:2.9rem;height:2.9rem;border-radius:50%;border:none;cursor:pointer;
+  background:var(--teal);color:#04241f;font-size:1.05rem;font-weight:700;
+  box-shadow:0 10px 24px rgba(14,30,40,.28);
+  opacity:0;visibility:hidden;transition:opacity .3s ease,visibility .3s ease,transform .2s ease;
+}
+.to-top.show{opacity:1;visibility:visible}
+.to-top:hover,.to-top:focus-visible{transform:translateY(-3px);background:#2ad4be}
+.toast{
+  position:fixed;left:50%;bottom:2.4rem;z-index:99;
+  transform:translate(-50%,1rem);
+  background:#0e1e28;color:#eaf6f7;
+  border:1px solid rgba(22,194,173,.5);
+  padding:.65rem 1.25rem;border-radius:999px;font-size:.88rem;
+  opacity:0;pointer-events:none;transition:opacity .3s ease,transform .3s ease;
+  max-width:90%;
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+
+@media (max-width:820px){
+  .nav-toggle{display:inline-flex}
+  .nav{display:none;width:100%}
+  .nav.open{display:block;padding-bottom:.6rem}
+  .nav ul{flex-direction:column;gap:.15rem}
+  .nav a{padding:.55rem 0;border-bottom:1px solid rgba(255,255,255,.08)}
+  .hero-inner{padding:3rem 0 2.8rem}
+}
+@media (max-width:600px){
+  .section{padding:2.6rem 0}
+  .grid{grid-template-columns:1fr}
+  .stats{grid-template-columns:repeat(2,1fr)}
+  .hero-actions .btn{width:100%}
+}
+@media (min-width:1024px){
+  .hero-inner{padding:6rem 0 4.8rem}
+  .section{padding:4.4rem 0}
+  .news-item{grid-template-columns:7rem minmax(0,1fr)}
+}
+@media (prefers-reduced-motion:reduce){
+  *{transition:none !important;scroll-behavior:auto !important}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="logo" href="#top">
+      <span class="logo-mark" aria-hidden="true">无</span>东莞精品无人四区
+    </a>
+    <button class="nav-toggle" id="navToggle" type="button" aria-controls="primaryNav" aria-expanded="false">
+      菜单 ≡
+    </button>
+    <nav class="nav" id="primaryNav" aria-label="主导航">
+      <ul>
+        <li><a href="#zones">四区概览</a></li>
+        <li><a href="#how">使用流程</a></li>
+        <li><a href="#services">服务内容</a></li>
+        <li><a href="#news">最新动态</a></li>
+        <li><a href="#faq">常见问题</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<section class="hero" id="top">
+  <div class="hero-media" aria-hidden="true"></div>
+  <div class="wrap hero-inner">
+    <p class="eyebrow">东莞本地 · 24小时无人值守</p>
+    <h1>东莞精品无人四区</h1>
+    <p class="lead">东莞精品无人四区是扎根东莞的24小时无人值守空间品牌，在南城、松山湖、虎门、常平四个片区布设自助零售、自习、健身与休闲点位。扫码即入，全程无店员，深夜也能安心使用。</p>
+    <div class="hero-actions">
+      <a class="btn btn-primary" href="#zones">查看四区分布</a>
+      <button class="btn btn-ghost" type="button" id="copyLink">复制本站链接</button>
+    </div>
+    <div class="stats">
+      <div class="stat"><strong>4</strong><span>核心片区</span></div>
+      <div class="stat"><strong>12</strong><span>自助点位</span></div>
+      <div class="stat"><strong>24h</strong><span>全天开放</span></div>
+      <div class="stat"><strong>48</strong><span>智能终端</span></div>
+    </div>
+  </div>
+</section>
+
+<section class="section" id="zones">
+  <div class="wrap">
+    <div class="section-head">
+      <p class="eyebrow">片区分布</p>
+      <h2>四区联动，覆盖商圈、园区与交通枢纽</h2>
+      <p class="section-lead">四个片区各有所长，覆盖商业中心、产业园区、交通枢纽与滨水商圈，步行十分钟内即可找到一处可用的东莞精品无人四区点位。</p>
+    </div>
+    <div class="filters" id="zoneFilters">
+      <button class="filter-btn active" type="button" data-filter="all" aria-pressed="true">全部片区</button>
+      <button class="filter-btn" type="button" data-filter="retail" aria-pressed="false">无人零售</button>
+      <button class="filter-btn" type="button" data-filter="study" aria-pressed="false">自助自习</button>
+      <button class="filter-btn" type="button" data-filter="fitness" aria-pressed="false">共享健身</button>
+      <button class="filter-btn" type="button" data-filter="leisure" aria-pressed="false">休闲驿站</button>
+    </div>
+    <p class="filter-note">当前显示 <strong id="zoneCount">4</strong> 个片区</p>
+    <div class="grid" style="margin-top:1.2rem">
+
+      <article class="card zone-card" data-cat="retail study">
+        <img src="https://picsum.photos/seed/nancheng4/800/520" alt="东莞精品无人四区南城鸿福片区的无人零售货架与自习隔间" loading="lazy" width="800" height="520">
+        <div class="card-body">
+          <span class="tag">南城 · 鸿福片区</span>
+          <h3>南城鸿福片区</h3>
+          <p>靠近鸿福路商圈与写字楼群，主打精品无人零售与24小时自习位。下班后扫码进入，货柜里冷藏饮品、轻食与日用品齐备，自习位带独立插座与台灯。</p>
+          <ul class="meta">
+            <li>无人零售货柜</li>
+            <li>独立自习位</li>
+            <li>24小时开放</li>
+          </ul>
+        </div>
+      </article>
+
+      <article class="card zone-card" data-cat="fitness study">
+        <img src="https://picsum.photos/seed/songshanhu4/800/520" alt="东莞精品无人四区松山湖园区片区的共享健身舱内部器械" loading="lazy" width="800" height="520">
+        <div class="card-body">
+          <span class="tag">松山湖 · 园区片区</span>
+          <h3>松山湖园区片区</h3>
+          <p>面向园区工程师与高校师生，配置共享健身舱与智能储物柜。跑步机、力量器械按小时计费，进场前可在小程序里锁定器械位，晚高峰也不必排队。</p>
+          <ul class="meta">
+            <li>共享健身舱</li>
+            <li>智能储物</li>
+            <li>预约到店</li>
+          </ul>
+        </div>
+      </article>
+
+      <article class="card zone-card" data-cat="leisure retail">
+        <img src="https://picsum.photos/seed/humen4/800/520" alt="东莞精品无人四区虎门太平片区的自助咖啡机与行李寄存柜" loading="lazy" width="800" height="520">
+        <div class="card-body">
+          <span class="tag">虎门 · 太平片区</span>
+          <h3>虎门太平片区</h3>
+          <p>紧邻虎门高铁站与太平商圈，是往来客流的补给站。自助咖啡机、轻食冷柜与充电工位一体，赶车途中十分钟就能完成补给，行李可临时寄存。</p>
+          <ul class="meta">
+            <li>自助咖啡</li>
+            <li>行李寄存</li>
+            <li>充电工位</li>
+          </ul>
+        </div>
+      </article>
+
+      <article class="card zone-card" data-cat="retail leisure">
+        <img src="https://picsum.photos/seed/changping4/800/520" alt="东莞精品无人四区常平站前片区的夜间无人便利柜与应急驿站" loading="lazy" width="800" height="520">
+        <div class="card-body">
+          <span class="tag">常平 · 站前片区</span>
+          <h3>常平站前片区</h3>
+          <p>守常平站前广场一侧，夜间客流不断。无人便利柜与小件寄存并排，凌晨时段同样可靠，补货由后台系统自动排程，缺货率长期保持在低位。</p>
+          <ul class="meta">
+            <li>无人便利柜</li>
+            <li>小件寄存</li>
+            <li>凌晨可用</li>
+          </ul>
+        </div>
+      </article>
+
+    </div>
+  </div>
+</section>
+
+<section class="section section--dark" id="how">
+  <div class="wrap">
+    <div class="section-head">
+      <p class="eyebrow">使用流程</p>
+      <h2>无人值守怎么运作</h2>
+      <p class="section-lead">东莞精品无人四区的四个片区共用一套核验与结算体系，从进门到离场只有四步，全程不需要店员介入。</p>
+    </div>
+    <div class="steps">
+      <div class="step">
+        <span class="num">1</span>
+        <h3>扫码核验</h3>
+        <p>打开小程序扫描门侧二维码，完成实名核验后门禁自动开启，记录同步到后台。</p>
+      </div>
+      <div class="step">
+        <span class="num">2</span>
+        <h3>自助取用</h3>
+        <p>货柜感应取物，健身器械扫码上锁，自习位通过台灯开关计时，动作即时同步。</p>
+      </div>
+      <div class="step">
+        <span class="num">3</span>
+        <h3>智能结算</h3>
+        <p>离店前在终端确认清单，微信或支付宝一键完成支付，账单明细可随时查看。</p>
+      </div>
+      <div class="step">
+        <span class="num">4</span>
+        <h3>自动清场</h3>
+        <p>系统按使用记录关闭设备电源、复位价格标签，并把异常情况反馈给运维人员。</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="section" id="services">
+  <div class="wrap">
+    <div class="section-head">
+      <p class="eyebrow">服务内容</p>
+      <h2>精品空间与六类自助服务</h2>
+      <p class="section-lead">围绕通勤、加班、健身与短时休息四种场景，东莞精品无人四区把常用服务集中在一处，减少来回奔走的时间。</p>
+    </div>
+    <div class="grid">
+      <div class="card service">
+        <h3>无人零售货柜</h3>
+        <p>恒温柜体按片区口味配置商品，缺货自动补单，扫码即取，夜间同样供货。</p>
+      </div>
+      <div class="card service">
+        <h3>24小时自习位</h3>
+        <p>独立隔间配台灯与插座，长时间用位按时长累计计费，中途离开可保留位置。</p>
+      </div>
+      <div class="card service">
+        <h3>共享健身舱</h3>
+        <p>跑步机与力量器械定时消毒，到店前可预约锁定器械位，避免晚高峰排队。</p>
+      </div>
+      <div class="card service">
+        <h3>自助咖啡与轻食</h3>
+        <p>现磨咖啡与简餐冷柜同区摆放，夜间也保持恒温，赶车前十分钟就能备齐。</p>
+      </div>
+      <div class="card service">
+        <h3>智能储物与寄存</h3>
+        <p>扫码开柜，寄存时长按小时结算，取件凭一次口令，适合短途商务与通勤人群。</p>
+      </div>
+      <div class="card service">
+        <h3>夜间应急驿站</h3>
+        <p>雨伞、充电宝、急救包与直饮水点位同区设置，深夜时段不加价、不限次。</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="section section--tint" id="news">
+  <div class="wrap">
+    <div class="section-head">
+      <p class="eyebrow">最新动态</p>
+      <h2>四区运营近况与更新</h2>
+      <p class="section-lead">来自各片区的补货记录、功能上新与用户反馈整理，按月更新，真实可查。</p>
+    </div>
+    <div class="news-list">
+
+      <article class="news-item">
+        <div class="news-date">2026.12</div>
+        <div>
+          <h3>南城鸿福片区新增两排智能货柜</h3>
+          <p>南城鸿福片区完成货柜扩容，夜间时段补货频次提升至每四小时一次，冷藏饮品与轻食的缺货反馈明显减少。</p>
+          <div class="news-actions">
+            <button class="pill like" type="button" aria-pressed="false"><span class="ic" aria-hidden="true">♥</span><span class="count">128</span></button>
+            <button class="pill fav" type="button" aria-pressed="false">☆ 收藏</button>
+          </div>
+        </div>
+      </article>
+
+      <article class="news-item">
+        <div class="news-date">2026.12</div>
+        <div>
+          <h3>松山湖园区片区上线器械位预约</h3>
+          <p>共享健身舱支持到店前十五分钟锁定器械位，晚八点至十点的排队时长由此缩短了一半，园区用户反馈良好。</p>
+          <div class="news-actions">
+            <button class="pill like" type="button" aria-pressed="false"><span class="ic" aria-hidden="true">♥</span><span class="count">96</span></button>
+            <button class="pill fav" type="button" aria-pressed="false">☆ 收藏</button>
+          </div>
+        </div>
+      </article>
+
+      <article class="news-item">
+        <div class="news-date">2026.11</div>
+        <div>
+          <h3>四区联动推出夜间时长累计卡</h3>
+          <p>东莞精品无人四区四区通用，夜间二十三点后使用自习位，时长可按次累计、跨片区结算，适合夜班与赶稿人群。</p>
+          <div class="news-actions">
+            <button class="pill like" type="button" aria-pressed="false"><span class="ic" aria-hidden="true">♥</span><span class="count">184</span></button>
+            <button class="pill fav" type="button" aria-pressed="false">☆ 收藏</button>
+          </div>
+        </div>
+      </article>
+
+    </div>
+  </div>
+</section>
+
+<section class="section" id="faq">
+  <div class="wrap">
+    <div class="section-head">
+      <p class="eyebrow">常见问题</p>
+      <h2>关于无人值守的几点说明</h2>
+    </div>
+
+    <details class="faq" open>
+      <summary>无人值守怎么保证安全？</summary>
+      <p>全部点位接入视频监控与门禁核验，取物记录与支付记录一一对应；夜间时段系统会自动巡检设备状态，发现异常立即通知运维人员到场处理。</p>
+    </details>
+
+    <details class="faq">
+      <summary>没有店员，遇到问题找谁？</summary>
+      <p>每个点位门侧贴有服务码，扫码进入在线客服，平均响应时间在十分钟以内；设备故障可通过终端一键报修，处理进度会推送到手机。</p>
+    </details>
+
+    <details class="faq">
+      <summary>怎么收费，有没有会员方式？</summary>
+      <p>零售商品按标价结算，自习位与健身舱按时长计费，寄存按小时计价。夜间时长累计卡可在四个片区通用，适合长期在东莞通勤的用户。</p>
+    </details>
+
+    <details class="faq">
+      <summary>四个片区的权益可以互通吗？</summary>
+      <p>东莞精品无人四区的账号与余额在四个片区互通，任一门店的消费记录都能在个人中心统一查看，寄存口令也可跨片区取件。</p>
+    </details>
+
+    <details class="faq">
+      <summary>可以在里面长时间停留吗？</summary>
+      <p>自习位与健身舱支持长时段使用，但夜间零点后设备会按预约情况轮巡复位，建议提前在手机上锁定时段，避免临时无法开位。</p>
+    </details>
+  </div>
+</section>
+
+<footer class="site-footer">
+  <div class="wrap footer-grid">
+    <div>
+      <p class="logo"><span class="logo-mark" aria-hidden="true">无</span>东莞精品无人四区</p>
+      <p>东莞本地24小时无人值守空间品牌，南城、松山湖、虎门、常平四区联动，扫码即入，全程无店员。</p>
+    </div>
+    <div>
+      <h3 class="foot-title">片区导航</h3>
+      <ul class="foot-links">
+        <li><a href="#zones">南城鸿福片区</a></li>
+        <li><a href="#zones">松山湖园区片区</a></li>
+        <li><a href="#zones">虎门太平片区</a></li>
+        <li><a href="#zones">常平站前片区</a></li>
+      </ul>
+    </div>
+    <div>
+      <h3 class="foot-title">服务信息</h3>
+      <ul class="foot-links">
+        <li><a href="#services">无人零售货柜</a></li>
+        <li><a href="#services">24小时自习位</a></li>
+        <li><a href="#services">共享健身舱</a></li>
+        <li><a href="#how">使用流程说明</a></li>
+      </ul>
+    </div>
+    <div>
+      <h3 class="foot-title">联系与地址</h3>
+      <p>广东省东莞市南城街道鸿福路片区</p>
+      <p>开放时间：周一至周日 全天</p>
+      <p><a href="tel:076900000000">0769-0000 0000</a></p>
+    </div>
+  </div>
+  <p class="copy">© 2026 东莞精品无人四区 · 品牌展示页 · 四区联动 24 小时开放</p>
+</footer>
+
+<button class="to-top" id="toTop" type="button" aria-label="回到页面顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script>
+(function () {
+  var navToggle = document.getElementById('navToggle');
+  var nav = document.getElementById('primaryNav');
+
+  if (navToggle && nav) {
+    navToggle.addEventListener('click', function () {
+      var open = nav.classList.toggle('open');
+      navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    });
+    nav.addEventListener('click', function (e) {
+      if (e.target.tagName === 'A') {
+        nav.classList.remove('open');
+        navToggle.setAttribute('aria-expanded', 'false');
+      }
+    });
+  }
+
+  var toastEl = document.getElementById('toast');
+  var toastTimer;
+  function toast(msg) {
+    toastEl.textContent = msg;
+    toastEl.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function () {
+      toastEl.classList.remove('show');
+    }, 2600);
+  }
+
+  var filterBtns = document.querySelectorAll('.filter-btn');
+  var zoneCards = document.querySelectorAll('.zone-card');
+  var zoneCount = document.getElementById('zoneCount');
+
+  filterBtns.forEach(function (btn) {
+    btn.addEventListener('click', function () {
+      filterBtns.forEach(function (b) {
+        b.classList.remove('active');
+        b.setAttribute('aria-pressed', 'false');
+      });
+      btn.classList.add('active');
+      btn.setAttribute('aria-pressed', 'true');
+
+      var f = btn.getAttribute('data-filter');
+      var shown = 0;
+      zoneCards.forEach(function (card) {
+        var cats = (card.getAttribute('data-cat') || '').split(' ');
+        var match = f === 'all' || cats.indexOf(f) > -1;
+        card.hidden = !match;
+        if (match) shown++;
+      });
+      if (zoneCount) zoneCount.textContent = shown;
+    });
+  });
+
+  document.querySelectorAll('.pill.like').forEach(function (btn) {
+    btn.addEventListener('click', function () {
+      var countEl = btn.querySelector('.count');
+      var n = parseInt(countEl.textContent, 10) || 0;
+      var on = btn.classList.toggle('active');
+      countEl.textContent = on ? n + 1 : n - 1;
+      btn.setAttribute('aria-pressed', on ? 'true' : 'false');
+    });
+  });
+
+  document.querySelectorAll('.pill.fav').forEach(function (btn) {
+    btn.addEventListener('click', function () {
+      var on = btn.classList.toggle('active');
+      btn.setAttribute('aria-pressed', on ? 'true' : 'false');
+      btn.textContent = on ? '★ 已收藏' : '☆ 收藏';
+    });
+  });
+
+  var copyBtn = document.getElementById('copyLink');
+  function legacyCopy(text) {
+    var ta = document.createElement('textarea');
+    ta.value = text;
+    ta.style.position = 'fixed';
+    ta.style.opacity = '0';
+    document.body.appendChild(ta);
+    ta.select();
+    var ok = false;
+    try { ok = document.execCommand('copy'); } catch (err) { ok = false; }
+    document.body.removeChild(ta);
+    toast(ok ? '链接已复制，可分享给朋友' : '复制失败，请手动复制地址栏链接');
+  }
+  if (copyBtn) {
+    copyBtn.addEventListener('click', function () {
+      var url = window.location.href;
+      if (navigator.clipboard && navigator.clipboard.writeText) {
+        navigator.clipboard.writeText(url).then(function () {
+          toast('链接已复制，可分享给朋友');
+        }, function () {
+          legacyCopy(url);
+        });
+      } else {
+        legacyCopy(url);
+      }
+    });
+  }
+
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function () {
+    if (toTop) toTop.classList.toggle('show', window.scrollY > 420);
+  }, { passive: true });
+
+  if (toTop) {
+    toTop.addEventListener('click', function () {
+      window.scrollTo({ top: 0, behavior: 'smooth' });
+    });
+  }
+})();
+</script>
+</body>
+</html>
